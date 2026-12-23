@@ -21,6 +21,8 @@ I like turning messy, manual work (copying data from websites, fixing broken spr
 
 | Project | What it does | Stack |
 |---|---|---|
+| [replay-twin](https://github.com/Esbegri/replay-twin) | Finds the ranked Age of Empires II games played most like yours, right in the browser ([live demo](https://esbegri.github.io/replay-twin/)) | Rust · Python · WebAssembly |
+| [python-web-scraper-demo](https://github.com/Esbegri/python-web-scraper-demo) | Scrapes a multi-page website into clean Excel and CSV files, with pagination, retries and deduplication | Python · pandas |
 | [financial-data-scraper](https://github.com/Esbegri/financial-data-scraper) | Extracts and consolidates financial statements (income, balance sheet, cash flow) from JS-rendered platforms | Python |
 | [file-processor-api](https://github.com/Esbegri/file-processor-api) | REST API for cleaning and validating emails, phone numbers and URLs | Rust · Axum |
 | [esbegri_scraper](https://github.com/Esbegri/esbegri_scraper) | Fast async web scraper that stores results in SQLite | Rust · tokio |
